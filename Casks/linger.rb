@@ -1,6 +1,6 @@
 cask "linger" do
-  version "20261101-2151"
-  sha256 "f4202d57cc3eeb2d098a481f8821bdfd611fc3e755261934c0cdba16bcd02566"
+  version "20261130-1218"
+  sha256 "a312c74607a23d73cc8424c34569a18166e940ddac3b2127ea9f3bb422c795b8"
 
   url "https://github.com/michaelrigart/linger/releases/download/#{version}/Linger-#{version}.zip"
   name "Linger"
