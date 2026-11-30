@@ -1,19 +1,19 @@
 class Tagteam < Formula
   desc "Multi-account switcher for AI coding agent CLIs"
   homepage "https://github.com/michaelrigart/tagteam"
-  version "20261111.1935.0"
+  version "20261130.1234.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/michaelrigart/tagteam/releases/download/v20261111.1935.0/tagteam-aarch64-apple-darwin.tar.xz"
-    sha256 "9be4ebe37f8a950d64a31ad4f0cb2730982dc3fe14e872705799cfbd7ddb6fd0"
+    url "https://github.com/michaelrigart/tagteam/releases/download/v20261130.1234.0/tagteam-aarch64-apple-darwin.tar.xz"
+    sha256 "405c1091ab4779360305333899d113a9d7692c8ca547d34b9ef1d64006b00818"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/michaelrigart/tagteam/releases/download/v20261111.1935.0/tagteam-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "e5cd8d72fa01eb9f92887168788b22d54d306ae0556a8e89c038c7daaac50b6c"
+      url "https://github.com/michaelrigart/tagteam/releases/download/v20261130.1234.0/tagteam-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "35ba3ebee614c4c2029c88c04c134cbc000f2638c10b004ab5a35a28febdbf8b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/michaelrigart/tagteam/releases/download/v20261111.1935.0/tagteam-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "7aa9904af3de547f3f09d69de3857261227e89fe0499d7f4147a2edaf1e6f73c"
+      url "https://github.com/michaelrigart/tagteam/releases/download/v20261130.1234.0/tagteam-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "c5f5d185a0a59c4f199b3d9eacc18d90b3a7a22fc483429b057bf5f973f543bb"
     end
   end
   license "MIT"
